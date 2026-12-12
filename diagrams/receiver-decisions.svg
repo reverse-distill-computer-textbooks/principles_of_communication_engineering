@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 227" role="img" aria-labelledby="title desc">
+<title id="title">Common-covariance MAP inference</title><desc id="desc">A raw observation is projected into whitened coordinates, where distances are comparable. Prior odds are added before making a decision.</desc>
+<rect width="720" height="227" rx="18" fill="#edf5ff"/>
+<g stroke="#0f4566" stroke-width="3" fill="none">
+<rect x="20" y="54" width="187" height="119" rx="12"/><rect x="267" y="54" width="186" height="119" rx="12"/><rect x="513" y="54" width="187" height="119" rx="12"/>
+<path d="M218 114h38m-8-7 8 7-8 7 M464 114h38m-8-7 8 7-8 7"/>
+</g>
+<g fill="#0b2f45" font-family="system-ui,sans-serif" text-anchor="middle"><g font-weight="700" font-size="19">
+<text x="113" y="92">Observe</text><text x="360" y="92">Whiten</text><text x="606" y="92">Decide</text></g>
+<g font-size="15"><text x="113" y="126">Correlated residuals</text><text x="360" y="126">Compare distances</text><text x="606" y="126">Add log-prior odds</text><text x="113" y="149">in raw coordinates</text><text x="360" y="149">with unit covariance</text><text x="606" y="149">or report a tie</text></g>
+</g></svg>

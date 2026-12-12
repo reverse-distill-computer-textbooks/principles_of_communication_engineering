@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Start here",
+    "file": "start.md",
+    "part": "Orientation"
+  },
+  {
+    "title": "1. Communication as inference",
+    "file": "chapters/01-communication-as-inference.md",
+    "part": "Probability and waveforms"
+  },
+  {
+    "title": "2. Probability for uncertain observations",
+    "file": "chapters/02-probability-for-decisions.md",
+    "part": "Probability and waveforms"
+  },
+  {
+    "title": "3. Working with random waveforms",
+    "file": "chapters/03-random-waveforms.md",
+    "part": "Probability and waveforms"
+  },
+  {
+    "title": "4. Designing an optimal receiver",
+    "file": "chapters/04-optimal-receivers.md",
+    "part": "Receivers, rates and reliability"
+  },
+  {
+    "title": "5. Trading energy, bandwidth, and delay for reliable data",
+    "file": "chapters/05-efficiency-and-reliability.md",
+    "part": "Receivers, rates and reliability"
+  },
+  {
+    "title": "6. Making coded communication practical",
+    "file": "chapters/06-making-coding-practical.md",
+    "part": "Coding, channels and source waveforms"
+  },
+  {
+    "title": "7. Channels with filtering, phase uncertainty, and fading",
+    "file": "chapters/07-channels-with-memory-and-fading.md",
+    "part": "Coding, channels and source waveforms"
+  },
+  {
+    "title": "8. Sending a continuous-valued source",
+    "file": "chapters/08-waveform-communication.md",
+    "part": "Coding, channels and source waveforms"
+  }
+]
